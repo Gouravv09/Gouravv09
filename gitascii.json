@@ -219,7 +219,8 @@
           "email": "mailto:gouravv.a0910@gmail.com"
         },
         "hideBorder": true,
-        "hideDecorations": false
+        "hideDecorations": false,
+        "badgeStyle": "skillicons"
       },
       "locked": false,
       "visible": true,
@@ -239,7 +240,7 @@
   "templateId": "terminal",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1798536258498_a64o7",
-    "updatedAt": "2026-12-29T09:24:22.377Z"
+    "revision": "rev_1798637975366_tn7q0",
+    "updatedAt": "2026-12-30T13:39:39.769Z"
   }
 }
